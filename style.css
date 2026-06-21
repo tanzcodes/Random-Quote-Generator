@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quote-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.quote-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.quote-icon {
+    font-size: 60px;
+    color: #a78bfa;
+    line-height: 1;
+    margin-bottom: 10px;
+    font-family: Georgia, serif;
+}
+
+
+.quote-text {
+    font-size: 20px;
+    color: #1e293b;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.quote-author {
+    font-size: 15px;
+    color: #64748b;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+
+.separator {
+    border: none;
+    border-top: 1px solid #f1f5f9;
+    margin-bottom: 25px;
+}
+
+.quote-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 12px;
+    cursor: pointer;
+    width: 100%;
+    box-shadow: 0 5px 15px rgba(118, 75, 162, 0.3);
+    transition: all 0.2s ease;
+}
+
+.quote-btn:hover {
+    opacity: 0.9;
+    box-shadow: 0 7px 20px rgba(118, 75, 162, 0.4);
+}
+
+.quote-btn:active {
+    transform: scale(0.98);
+}
